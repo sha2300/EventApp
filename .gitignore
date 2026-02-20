@@ -1,0 +1,84 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# =====================
+# Android / Gradle
+# =====================
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+*/build/
+
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# =====================
+# IntelliJ / Android Studio
+# =====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+log/
+tmp/
+.DS_Store
+
+# Android Studio generated
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/gradle.xml
+/.idea/misc.xml
+/.idea/jarRepositories.xml
+/.idea/compiler.xml
+/.idea/vcs.xml
+
+# =====================
+# Kotlin (если вдруг появится)
+# =====================
+.kotlin/
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# Keystore / Signing
+# =====================
+*.jks
+*.keystore
+key.properties
+
+
+# =====================
+# NDK / OS files
+# =====================
+*.swp
+Thumbs.db

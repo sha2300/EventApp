@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Фильтр"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+            <RadioButton
+                android:id="@+id/rbFilterNone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Без фильтра"
+                android:checked="true"/>
+            <RadioButton
+                android:id="@+id/rbFuture"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Будущие"/>
+            <RadioButton
+                android:id="@+id/rbPast"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Прошедшие"/>
+            <RadioButton
+                android:id="@+id/rbOrganizer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="По организатору"/>
+            <RadioButton
+                android:id="@+id/rbGuest"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="С определённым гостем"/>
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Person для фильтра"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/spPerson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сортировка"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="18dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgSort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+            <RadioButton
+                android:id="@+id/rbSortDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="По дате"
+                android:checked="true"/>
+            <RadioButton
+                android:id="@+id/rbSortOrganizer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="По организатору"/>
+            <RadioButton
+                android:id="@+id/rbSortGuests"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="По количеству гостей"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnApply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Применить"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
